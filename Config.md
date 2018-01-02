@@ -21,7 +21,7 @@ You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` exc
   * **Default:** computerAction.txt
 * `FileEditedMargin`
   * **Format:** Seconds*
-  * **Description:** The maximum amount of seconds the last-edited timestamp of the `ActionFile` can be _less_ than the datetime.
+  * **Description:** The maximum amount of seconds the last-edited timestamp of the `ActionFile` can be _less_ than the datetime. For most this setting can be left as is. This setting is just to make sure the software don't act on old files that for some reason have not be deleted.
   * **Example:** `30` - the age of the `ActionFile` can be no more than 30 seconds
   * **Default:** 30
 * `SleepTime`
