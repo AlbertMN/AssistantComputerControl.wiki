@@ -28,5 +28,10 @@ You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` exc
   * **Format:** Milliseconds*
   * **Description:** The amount of milliseconds the software waits after each search before it starts a new search after the `ActionFile`. A high wait will make the software take less of your computers' resources and a low wait will result in a more smooth (and faster) experience, as the software will detect the `ActionFile` faster and do the action
   * **Default:** 500
+* `UnmuteOnVolumeChange`
+  * **Format:** Boolean (true or false)
+  * **Description:** Whether the PC should be unmuted when the volume is changed via. the software. Example; PC is muted, the software sets the PC volume to _x_ percent, and the PC automatically gets unmuted (if this setting is true, otherwise it will do the opposite)
+  * **Default:** true
+
 
 _* One whole number; no decimals or spaces allowed_
