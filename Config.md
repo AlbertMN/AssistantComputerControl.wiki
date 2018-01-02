@@ -1,6 +1,6 @@
 # Editing the config file
 Wherever the software `.exe` file is a `.config` file will be generated. The format of the config is [`xml`](https://www.w3schools.com/xml/xml_whatis.asp) and a correct format is required for the config to work.
-
+The name of the config file will _always_ be the name of the software .exe file with an `.config` extension.
 
 ### What can/can't I change?
 You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` except for the setting with the "config_version" key. You can edit the `value` attribute, example:
