@@ -25,7 +25,7 @@ Here you will find a list of all the current supported actions & parameters in t
 * `set_volume` **_NEW_**
   * **Description:** Sets the volume of the current playback device to _x_ percent
   * **Parameters:** _Required_
-    `%number%`
+    * `%number%`
       * **Description:** the number-percent the volume of the current playback device will be set to
       * **Type:** number
       * **Range:** 0-100
