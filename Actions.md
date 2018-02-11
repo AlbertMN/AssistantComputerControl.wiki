@@ -3,13 +3,23 @@ Here you will find a list of all the current supported actions & parameters in t
 ## Supported actions
 * `shutdown`
   * **Description:** Shuts down the computer
-  * **Parameters:** _none_
+  * **Parameters:** _optional_
+    * All accepted shutdown parameters: [list](https://technet.microsoft.com/en-us/library/bb491003.aspx)
+    * **Default:** `/s /t 0`
+    * **Description:** Parameters are added after the `/s` parameter: `/s %parameters%`. If `/t` is not a part of the parameter `/t 0` will be appended after the HCC-parameter: `/s %parameter% /t 0`
 * `restart`
   * **Description:** Restarts the computer
-  * **Parameters:** _none_
+  * **Parameters:** _optional_
+    * All accepted shutdown parameters: [list](https://technet.microsoft.com/en-us/library/bb491003.aspx)
+    * **Default:** `/r /t 0`
+    * **Description:** Parameters are added after the `/r` parameter: `/r %parameters%`. If `/t` is not a part of the parameter `/t 0` will be appended after the HCC-parameter: `/r %parameter% /t 0`
 * `sleep`
   * **Description:** Puts the computer in hibernate state (sleep)
-  * **Parameters:** _none_
+  * **Parameters:** _optional_:
+    * `%bool%`
+      * **Description:** Whether to force sleep-mode or not. True = force sleep
+      * **Default:** `true`
+      * **Type:** boolean _(true/false)_
 * `logout`
   * **Description:** Logs out of the current user
   * **Parameters:** _none_
