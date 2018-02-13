@@ -6,13 +6,18 @@ Here you will find a list of all the current supported actions & parameters in t
   * **Parameters:** _optional_
     * All accepted shutdown parameters: [list](https://technet.microsoft.com/en-us/library/bb491003.aspx)
     * **Default:** `/s /t 0`
-    * **Description:** Parameters are added after the `/s` parameter: `/s %parameters%`. If `/t` is not a part of the parameter `/t 0` will be appended after the HCC-parameter: `/s %parameter% /t 0`
+    * **Description:** Parameters are added after the `/s` parameter: `/s %parameters%`. If `/t` is not a part of the parameter `/t 0` will be appended after the ACC-parameter: `/s %parameter% /t 0`
 * `restart`
   * **Description:** Restarts the computer
   * **Parameters:** _optional_
     * All accepted shutdown parameters: [list](https://technet.microsoft.com/en-us/library/bb491003.aspx)
     * **Default:** `/r /t 0`
-    * **Description:** Parameters are added after the `/r` parameter: `/r %parameters%`. If `/t` is not a part of the parameter `/t 0` will be appended after the HCC-parameter: `/r %parameter% /t 0`
+    * **Description:** Parameters are added after the `/r` parameter: `/r %parameters%`. If `/t` is not a part of the parameter `/t 0` will be appended after the ACC-parameter: `/r %parameter% /t 0`
+* `open` **_NEW_**
+  * **Description:** Open file or folder located in _(ACC.exe path)/shortcuts/_
+  * **Parameter:** File or folder to open _(required)_
+    * **Description:** File or folder name of what you wish to open
+    * **Type:** path & extension
 * `sleep`
   * **Description:** Puts the computer in hibernate state (sleep)
   * **Parameters:** _optional_:
@@ -40,8 +45,7 @@ Here you will find a list of all the current supported actions & parameters in t
       * **Type:** number
       * **Range:** 0-100
   * _Notice:_ When using [IFTTT](https://ifttt.com/) the parameter (number) has to be the last item in the phrase. So _"... set pc volume to 40 percent"_ will _most likely_ not work, but _"... set pc volume to 40"_ always will*
-* `music` **_NEW_**
-  * **Description:** 
+* `music`
   * **Parameters:** _Required:_
     * `next`
       * **Description:** Plays the next song in queue
@@ -50,6 +54,9 @@ Here you will find a list of all the current supported actions & parameters in t
     * `previous`
       * **Description:** Plays the previous song
       * _Notice:_ In most cases, this will just go to the start of the current song (replay it)
+* `die` **_NEW_**
+  * **Description:** Close ACC
+  * **Parameters:** _none_
 
 
 _* More in-depth explanation: IFTTT will sometimes treat a number-parameter like a word if it isn't the last word in the pickup-phrase. So the if anything comes after the number, like "percent", IFTTT might pick it up as "five" instead of "5"_
