@@ -1,4 +1,4 @@
-This guide shows you how to manually set up the HCC software the way you want it.
+This guide shows you how to manually set up the ACC software the way you want it.
 
 This program is quite simple. All it does is telling the computer what to do from reading a `.txt` file and execute the action that the file tells it to. Everything with the Google Home is handled [IFTTT](https://ifttt.com/) & [Dropbox](https://www.dropbox.com/).
 If you're familiare with IFTTT you can probably skip the first three steps.
