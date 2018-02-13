@@ -7,13 +7,17 @@ If the software is running while changes are made to the config, the changes wil
 ### What can/can't I change?
 You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` except for the setting with the "config_version" key. You can edit the `value` attribute, example:
 
-`<add key="CANNOT_EDIT" value="CAN_EDIT"/>`
+`<add key="DON'T_EDIT" value="EDIT_THIS"/>`
 
 
 ### Config information
 **Latest config version:** 0.1
 
 **Current supported settings**
+* `CheckForUpdates`
+  * **Format:** Boolean (true or false)
+  * **Description:** Whether the ACC software should automatically check for updates and notify you when a new update is out _(if update is found you can chose if you wish to update or not)_
+  * **Default:** true
 * `ActionFilePath`
   * **Format:** Path
   * **Description:** Path to the file that the software searches for. If no full path is given it looks for the file in the same directory as the software is.
@@ -24,10 +28,6 @@ You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` exc
   * **Description:** The maximum amount of seconds the last-edited timestamp of the `ActionFile` can be _less_ than the datetime. For most this setting can be left as is. This setting is just to make sure the software don't act on old files that for some reason have not be deleted.
   * **Example:** `30` - the age of the `ActionFile` can be no more than 30 seconds
   * **Default:** 30
-* `SleepTime`
-  * **Format:** Milliseconds*
-  * **Description:** The amount of milliseconds the software waits after each search before it starts a new search after the `ActionFile`. A high wait will make the software take less of your computers' resources and a low wait will result in a more smooth (and faster) experience, as the software will detect the `ActionFile` faster and do the action
-  * **Default:** 500
 * `UnmuteOnVolumeChange`
   * **Format:** Boolean (true or false)
   * **Description:** Whether the PC should be unmuted when the volume is changed via. the software. Example; PC is muted, the software sets the PC volume to _x_ percent, and the PC automatically gets unmuted (if this setting is true, otherwise it will do the opposite)
