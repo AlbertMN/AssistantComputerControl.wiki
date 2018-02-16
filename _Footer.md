@@ -1,0 +1,1 @@
+* **Problem?** open an [issue](https://github.com/AlbertMN/AssistantComputerControl/issues)
