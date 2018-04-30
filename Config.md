@@ -18,8 +18,10 @@ You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` exc
   * **Format:** Boolean (true or false)
   * **Description:** Whether the ACC software should automatically check for updates and notify you when a new update is out _(if update is found you can chose if you wish to update or not)_
   * **Default:** true
-* `ActionFilePath`: **DEPRECATED**
-  *  _As of the release of version 0.3, this setting has been removed. ACC now search for any *.txt file instead of one specific file-name. This is done to fix issues with IFTTT and Dropbox syncing slowly, resulting in `%actionFileName%(x).txt being created (duplicates)`_
+* `ActionFilePath`: _changed in v0.3_
+  * **Format:** Path _(no filename/extension)_
+  * **Description:** The path where the ACC should look for generated action-files
+  * **Default:** _empty_ (current location)
 * `FileEditedMargin`
   * **Format:** Seconds*
   * **Description:** The maximum amount of seconds the last-edited timestamp of the `ActionFile` can be _less_ than the datetime. For most this setting can be left as is. This setting is just to make sure the software don't act on old files that for some reason have not be deleted.
