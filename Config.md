@@ -22,6 +22,10 @@ You may edit the `value` tag of all the `<add/>` tags within `<appSettings>` exc
   * **Format:** Path _(no filename/extension)_
   * **Description:** The path where the ACC should look for generated action-files
   * **Default:** _empty_ (current location)
+* `ActionFileExtension`: _new in v0.3_
+  * **Format:** File extension _(no path or `.`)_
+  * **Description:** The extension ACC should search for in the `ActionFilePath` folder. If the value is `txt`, ACC will look for any new *.txt files in the `ActionFileExtension` folder
+  * **Default:** txt
 * `FileEditedMargin`
   * **Format:** Seconds*
   * **Description:** The maximum amount of seconds the last-edited timestamp of the `ActionFile` can be _less_ than the datetime. For most this setting can be left as is. This setting is just to make sure the software don't act on old files that for some reason have not be deleted.
