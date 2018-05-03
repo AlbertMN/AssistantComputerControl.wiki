@@ -2,7 +2,7 @@ The use of parameters for actions. The setup guide shows you how to use actions 
 
 The quick explanation is that a parameter is just **`action:parameter`** in the "Create a file" > "Content" field in IFTTT.
 
-_This guide requires that you understand the initial setup guide, you can find it [here](https://github.com/AlbertMN/HomeComputerControl/blob/master/README.md#setup)._
+_This guide requires that you understand the initial setup guide, you can find it [here](https://github.com/AlbertMN/AssistantComputerControl#setup)._
 
 ## Using parameters
 Let's use the `set_volume` action for this guide. This action requires a parameter _[[as seen here]](https://github.com/AlbertMN/HomeComputerControl/wiki/Actions)_. This parameter has to be a whole number between 0-100.
