@@ -48,23 +48,17 @@ The next input that pops up is just the title / description for your applet, it 
 Now we're done on the IFTTT-side. To test your applet you can say "Hey Google -" and then the trigger you entered in _Step 3_. For me it's "Hey Google, shut down my computer" and Google will respond "Turning off your computer". This should create a file called `computerAction.txt`, containing `shutdown`, in the folder you specified.
 
 ### Step 6
-Grab the latest `HomeComputerControl.exe` from [Releases](https://github.com/AlbertMN/HomeComputerControl/releases) and place the file in the same Dropbox-folder that the `computerAction.txt` file is being generated in. As this is a new ".exe" file that Windows hasn't seen before, your anti-virus will most likely be protesting against you downloading the file, simply ignore the warnings and proceed with the download if it lets you. _Note if **you** are having doubts about the file the entire source-code can be found [here](https://github.com/AlbertMN/HomeComputerControl/blob/master/HomeComputerControl/Program.cs)_
+Grab the latest `AssistantComputerControl.exe` from [Releases](https://github.com/AlbertMN/AssistantComputerControl/releases) and place the file in the same Dropbox-folder that the `computerAction.txt` file is being generated in. As this is a new ".exe" file that Windows hasn't seen before, your anti-virus will most likely be protesting against you downloading and opening the file, simply ignore the warnings and proceed with the download if it lets you. _Note if **you** are having doubts about this software, the entire source-code can be found [here](https://github.com/AlbertMN/AssistantComputerControl/tree/v0.3/AssistantComputerControl)_
 
 ![Dropbox folder example (how it should look)](http://i.albe.pw/DWs0q.PNG)
 
-### Step 7
-If you want this software to work every time you start your computer (which you most likely do), you need to add a shortcut of the `HomeComputerControl.exe` in the Windows Startup-folder:
-- Press "Win + R" keys
-- Type `shell:startup` and press `OK`
-- Place the shortcut here _("[How to create a shortcut on Windows](http://www.thewindowsclub.com/create-desktop-shortcut-windows-10)")_
-
 ### Done!
-Now open the `HomeComputerControl.exe` file and you're good to go!
+Now open the `AssistantComputerControl.exe` file and you're good to go!
 Try tell your (Google) assistant to shut down your computer now, and it will do it!
 
 
-## How to impliment the other actions
-The setup just showed how to shutdown your computer, not restart, sleep, logout etc. These setups are almost _exactly_ the same as shutdown. All you have to do is type any of the following lines instead of `shutdown` in the "Content" field _([Step 4](https://github.com/AlbertMN/HomeComputerControl#step-4))_
+## How to implement the other actions
+The setup just showed how to shutdown your computer, not restart, sleep, logout etc. These setups are almost _exactly_ the same as shutdown. All you have to do is type any of the following lines instead of `shutdown` in the "Content" field. The complete list of supported actions can be found in [this](https://github.com/AlbertMN/AssistantComputerControl/wiki/Actions) wiki article.
 
 
-For info on how to use parameters, visit the ["Parameters"](https://github.com/AlbertMN/HomeComputerControl/wiki/Parameters) article in the Wiki.
+For info on how to use parameters, visit the ["Parameters"](https://github.com/AlbertMN/HomeComputerControl/wiki/Parameters) article in the wiki.
