@@ -1,9 +1,9 @@
 This guide shows you how to manually set up the ACC software the way you want it.
 
 This program is quite simple. All it does is telling the computer what to do from reading a `.txt` file and execute the action that the file tells it to. Everything with the Google Home is handled [IFTTT](https://ifttt.com/) & [Dropbox](https://www.dropbox.com/).
-If you're familiare with IFTTT you can probably skip the first three steps.
+If you're familiare with IFTTT and have Dropbox installed, you can probably skip the first three steps.
 
-In this setup guide we will setup the shutdown action.
+In this setup guide we will setup the shutdown action manually on IFTTT, with the Google Home. If you wish to do this for Amazon Alexa, the steps will be exactly the same.
 
 ### Step 1
 Register an IFTTT and Dropbox account if you haven't already
@@ -16,16 +16,16 @@ Register an IFTTT and Dropbox account if you haven't already
 ### Step 2
 _Creating the applet "this"_
 - Go to https://ifttt.com/create to create a new applet
-- Press "+this" and type "Google Assistant" in the search field
-- Click the Google Assistant box and choose "Say a simple phrase"
+- Press "+this" and type "Google Assistant" or "Amazon Alexa" in the search field. In this guide we'll be using the "Google Assistant" trigger, but if you're using Amazon Echo, use the "Amazon Alexa" trigger instead.
+- Click the Google Assistant or Amazon Alexa box and choose "Say a [simple] phrase"
 
 ### Step 3
 _Creating the trigger_
-Here you have to define what Google will react to. The first three input fields are for the voice-commands that will activate the shutdown sequence.
-Below is an example. You can write _whatever_ you want.
+Here you have to define what Google (or Alexa) will react to. The first three input fields are for the voice-commands that will activate the shutdown sequence, note, on Alexa you only get to pick _one_ phrase.
+Below is an example. You can write _whatever_ you want, example: "turn off my computer".
 ![Trigger example](http://i.albe.pw/eIFbS.PNG)
 
-The next field defines what you want the Google Assistant to respond, could be "Okay, turning off your computer" or "Alright boss" - anything.
+If you're using Google Assistant, the next field defines what you want the Google Assistant to respond, could be "Okay, turning off your computer" or "Alright boss" - anything. On the Echo you don't get to set the response, it will always say "OK, sending that to IFTTT"
 
 When you're finished, press "Create Trigger"
 
@@ -36,12 +36,12 @@ Now we've defined what will trigger the computer-shutdown, next press "+that".
 
 Once again we have a few input fields that we need to fill out, but now it's important that we put the _right_ content into these inputs.
 
-The first field, "File name" should be `computerAction`. The "Content" field below needs to be `shutdown`.
+The first field, "File name" can be anything, for the sake of simplicity, we use the filename `computerAction` for these guides. The "Content" field below needs to be `shutdown` - this is the `action` that AssistantComputerControl will do.
 Now, the last field, "Dropbox folder path" can be anything you like. This is just the folder in your Dropbox the file will be created in. In this setup guide we're gonna go for "IFTTT/".
 
 !["Create a text file" through Dropbox on IFTTT](http://i.albe.pw/cglcw.PNG)
 
-When you're done, press "Create action"
+When you're done, press "Create action".
 
 ### Step 5
 The next input that pops up is just the title / description for your applet, it can be anything you like. To finish the applet press "Finish".
@@ -61,4 +61,4 @@ Try tell your (Google) assistant to shut down your computer now, and it will do 
 The setup just showed how to shutdown your computer, not restart, sleep, logout etc. These setups are almost _exactly_ the same as shutdown. All you have to do is type any of the following lines instead of `shutdown` in the "Content" field. The complete list of supported actions can be found in [this](https://github.com/AlbertMN/AssistantComputerControl/wiki/Actions) wiki article.
 
 
-For info on how to use parameters, visit the ["Parameters"](https://github.com/AlbertMN/HomeComputerControl/wiki/Parameters) article in the wiki.
+For info on how to use parameters, visit the ["Parameters"](https://github.com/AlbertMN/AssistantComputerControl/wiki/Use-of-parameters) article in the wiki.
