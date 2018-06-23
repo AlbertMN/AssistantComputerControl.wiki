@@ -1,0 +1,3 @@
+AssistantComputerControl _(or ACC for short)_ is designed to be the middleman between an virtual assistant like Google Home or Amazon Alexa, and your computer. The software itself has nothing to do with any of the assistants - all it does is execute commands like, shutting down your computer, locking or restarting it; the rest is handled by [IFTTT](http://ifttt.com/) and [Dropbox](https://www.dropbox.com/). Together, these three services brings your voice-commands, to your computer.
+
+Without a service like IFTTT, ACC wouldn't be in contact with your assistant, and without a service like Dropbox, there would 
