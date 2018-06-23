@@ -7,7 +7,7 @@ This guide will take you through;
 ## What does "expert setup" do?
 Expert setup is for those who do not wish to _hack_ ACC, not be dependant of Dropbox (or even IFTTT), like the standard settings are build - make AssistantComputerControl their own, maybe even use it for something entirely different than its original purpose.
 
-This setup option allows the user to have total freedom over ACC. It doesn't apply all the standard default settings, but lets the user choose them. The settings mentioned are specifically the "Action folder path" and "Action file extension". These two settings determins where ACC looks for the action-file. If you don't know what is meant by "action file", the expert setup is probably not the way to go, but if you wish to learn, you can read about [how ACC works]() in [this]() Wiki article.
+This setup option allows the user to have total freedom over ACC. It doesn't apply all the standard default settings, but lets the user choose them. The settings mentioned are specifically the "Action folder path" and "Action file extension". These two settings determins where ACC looks for the action-file. If you don't know what is meant by "action file", the expert setup is probably not the way to go, but if you wish to learn, you can read about [how ACC works](https://github.com/AlbertMN/AssistantComputerControl/wiki/How-does-ACC-work%3F) in [this](https://github.com/AlbertMN/AssistantComputerControl/wiki/How-does-ACC-work%3F) Wiki article.
 
 ## What it requires of you
 * Knowing how ACC works, and why this option would (maybe) be the way to go for you
