@@ -1,3 +1,6 @@
+# OBSOLETE;
+### This Wiki page is obsolete as of version 1.0.0
+
 # Editing the config file
 Wherever the software `.exe` file is a `.config` file will be generated. The format of the config is [`xml`](https://www.w3schools.com/xml/xml_whatis.asp) and a correct format is required for the config to work.
 The name of the config file will _always_ be the name of the software .exe file with an `.config` extension.
