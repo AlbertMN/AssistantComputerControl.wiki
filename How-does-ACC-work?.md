@@ -1,3 +1,10 @@
+# Deprecated
+The official documentation has been moved to [Readme.io](https://acc.readme.io/docs) - better, more in-depth tutorials, documentation and general knowledge.
+
+
+
+-----------------------------------------------------------------------------
+
 This little article is for those, who wish to know what's behind the software; how it works.
 
 **AssistantComputerControl** _(or ACC for short)_ is designed to be the middleman between an virtual assistant like Google Home or Amazon Alexa, and your computer. The software itself has nothing to do with any of the assistants - all it does is execute commands like, shutting down your computer, locking or restarting it; the rest is handled by [IFTTT](http://ifttt.com/) and [Dropbox](https://www.dropbox.com/). Together, these three services brings your voice-commands, to your computer.
