@@ -1,3 +1,10 @@
+# Deprecated
+The official documentation has been moved to [Readme.io](https://acc.readme.io/docs) - better, more in-depth tutorials, documentation and general knowledge.
+
+
+
+-----------------------------------------------------------------------------
+
 The use of parameters for actions. The setup guide shows you how to use actions that don't require a parameter, but some actions either support or require the use of parameters. In this guide you will learn how to use them.
 
 The quick explanation is that a parameter is just **`action:parameter`** in the "Create a file" > "Content" field in IFTTT.
