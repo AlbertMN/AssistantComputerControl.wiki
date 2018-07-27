@@ -1,3 +1,10 @@
+# Deprecated
+The official documentation has been moved to [Readme.io](https://acc.readme.io/docs) - better, more in-depth tutorials, documentation and general knowledge.
+
+
+
+-----------------------------------------------------------------------------
+
 If the software or an action doesn't work; try go through this troubleshooting guide, and hopefully fix your problem!
 
 _ACC is short for AssistantComputerControl_
