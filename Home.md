@@ -1,3 +1,1 @@
-Hello there. Welcome to the AssistantComputerControl wiki!
-
-Here you will find a growing list of articles on how to use this software.
+The official documentation has been moved to [Readme.io](https://acc.readme.io/docs) - better, more in-depth tutorials, documentation and general knowledge.
