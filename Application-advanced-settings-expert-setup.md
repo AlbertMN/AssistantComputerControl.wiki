@@ -1,3 +1,10 @@
+# Deprecated
+The official documentation has been moved to [Readme.io](https://acc.readme.io/docs) - better, more in-depth tutorials, documentation and general knowledge.
+
+
+
+-----------------------------------------------------------------------------
+
 This guide will take you through;
 
 1. What "expert setup" and "advanced settings" is
