@@ -1,3 +1,10 @@
+# Deprecated
+The official documentation has been moved to [Readme.io](https://acc.readme.io/docs) - better, more in-depth tutorials, documentation and general knowledge.
+
+
+
+-----------------------------------------------------------------------------
+
 # OBSOLETE;
 ### This Wiki page is obsolete as of version 1.0.0
 
